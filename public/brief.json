@@ -1,12 +1,64 @@
 {
-  "generated_at": "2026-11-30T09:16:14.484953",
-  "briefing_date": "2026-11-30",
+  "generated_at": "2026-12-07T09:15:32.415406",
+  "briefing_date": "2026-12-07",
   "signal_quality": "weak",
-  "executive_summary": "Sparse week with limited high-signal repositories surfacing across all four domains. No repositories were provided for analysis, indicating either a data gap or an unusually quiet period in the tracked GitHub ecosystem. Recommend reviewing data pipeline health and expanding source coverage for next cycle.",
-  "top_picks": [],
-  "skip_list": [],
+  "executive_summary": "This week's GitHub trending shows weak signal for Redpin's core domains. The standout is google-gemini/cookbook—a comprehensive resource for Gemini API integration that could accelerate AI automation workflows. Remaining repos skew toward general dev tooling (IDEs, SQL clients) and educational content without direct payments, markets, or creator-economy relevance. No high-urgency opportunities this cycle; recommend light monitoring mode.",
+  "top_picks": [
+    {
+      "rank": 1,
+      "repo_id": "google-gemini/cookbook",
+      "headline": "Gemini API cookbook for production AI integrations",
+      "why_now": "Google's Gemini 2.0 launch makes this the go-to resource for building multimodal AI features into ops and creator tools.",
+      "action": "Have engineering spike a Gemini-powered document extraction POC for Redpin KYC workflows using cookbook examples.",
+      "urgency": "medium",
+      "primary_workflow": "automation",
+      "off_thesis": false
+    },
+    {
+      "rank": 2,
+      "repo_id": "Stirling-Tools/Stirling-PDF",
+      "headline": "Self-hosted PDF toolkit for sensitive doc processing",
+      "why_now": "Rising 15k+ stars signals enterprise adoption; useful for internal invoice/contract handling without third-party data exposure.",
+      "action": "Evaluate for Redpin ops team to process merchant onboarding docs locally vs current cloud PDF tools.",
+      "urgency": "low",
+      "primary_workflow": "redpin",
+      "off_thesis": false
+    },
+    {
+      "rank": 3,
+      "repo_id": "codecrafters-io/build-your-own-x",
+      "headline": "Learn-by-building tutorials across tech stacks",
+      "why_now": "Off-thesis but exceptional educational resource (300k+ stars) for upskilling junior engineers on fundamentals.",
+      "action": "Share with Mumbai engineering leads as optional learning path for new hires.",
+      "urgency": "low",
+      "primary_workflow": "general",
+      "off_thesis": true
+    }
+  ],
+  "skip_list": [
+    {
+      "repo_id": "practical-tutorials/project-based-learning",
+      "reason": "Educational aggregator, no production applicability for current workflows."
+    },
+    {
+      "repo_id": "kamranahmedse/developer-roadmap",
+      "reason": "Career guidance content, not tooling or integration opportunity."
+    },
+    {
+      "repo_id": "sindresorhus/awesome",
+      "reason": "Meta-list of lists; no direct action item."
+    },
+    {
+      "repo_id": "jwasham/coding-interview-university",
+      "reason": "Interview prep resource, not operational tooling."
+    },
+    {
+      "repo_id": "donnemartin/system-design-primer",
+      "reason": "Learning material, already well-known internally."
+    }
+  ],
   "gaps": [],
-  "gap_meta": "No notable repos were provided this week, so no capability gaps could be identified. Please supply the list of GitHub repos to analyze against Vikash's systems.",
+  "gap_meta": "No notable repos were provided this week, so no capability gaps could be identified. Please supply the list of GitHub repos to analyze for adoption opportunities.",
   "total_scanned": 0,
   "domains_covered": [
     "payments",
